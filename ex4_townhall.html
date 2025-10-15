@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>San Joaquin Valley Town Hall</title>
+  <style>
+    :root {
+      --gold: #ffcc80;
+      --gold-dark: #e1b76f;
+      --panel: #fde7c8;
+      --text: #222;
+      --muted: #666;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #fff; font-family: Arial, Helvetica, sans-serif; color: var(--text); }
+    .frame { width: 960px; margin: 18px auto; border: 1px solid var(--gold-dark); box-shadow: 0 0 0 3px #e7d2b1 inset; padding: 0 0 12px; }
+    header { display:flex; align-items:center; gap:14px; padding: 12px 14px; border-bottom: 2px solid var(--gold-dark); }
+    header img { width: 56px; height: 56px; object-fit: contain; }
+    header h1 { margin: 0; font-size: 28px; color: #9c5700; text-shadow: 1px 1px 0 #fff; }
+    header p.tag { margin: 0; color: var(--muted); }
+    .content { display:flex; gap: 16px; padding: 14px; }
+    .left { flex: 2; }
+    .right { flex: 1; background: var(--panel); padding: 12px; border: 1px solid var(--gold-dark); }
+    h2 { color: #000; font-size: 24px; }
+    h3 { color: #9c5700; }
+    .footer { padding: 10px 14px; border-top: 1px solid var(--gold-dark); color: var(--muted); text-align: right; }
+    a { color: #b45f06; }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <header>
+      <img src="https://valleytownhall.com/wp-content/uploads/2025/04/Icon_Yellow.png" alt="Town Hall Logo">
+      <div>
+        <h1>San Joaquin Valley Town Hall</h1>
+        <p class="tag">Bringing cutting-edge speakers to the valley</p>
+      </div>
+    </header>
+
+    <div class="content">
+      <section class="left">
+        <h2>This season's guest speakers</h2>
+        <ul>
+          <li>October: <a href="#">David Brancaccio</a></li>
+          <li>November: <a href="#">Andrew Ross Sorkin</a></li>
+          <li>January: <a href="#">Amy Chua</a></li>
+          <li>February: <a href="#">Scott Sampson</a></li>
+          <li>March: <a href="#">Carlos Eire</a></li>
+          <li>April: <a href="#">Ronan Tynan</a></li>
+        </ul>
+
+        <h3>Looking for a unique gift?</h3>
+        <p>Town Hall has the answer. For only $100, you can get a book of tickets for all of the remaining speakers. And the bargain includes a second book of tickets for a companion.</p>
+        <p>Or, for $50, you can give yourself the gift of our speakers, and still get an extra ticket for a companion, but for just one of the events.</p>
+        <p>See you at the next show?</p>
+
+        <p><em>Contact us by phone at (559) 555-1212 for ticket information.</em></p>
+      </section>
+
+      <aside class="right">
+        <h2>Lecture notes</h2>
+        <h3>Event change for November</h3>
+        <p>SJV Town Hall is pleased to announce the addition of award-winning author Andrew Ross Sorkin. The appearance of previously scheduled speaker, Greg Mortenson, has been postponed.</p>
+
+        <h3>Lecture day, time, and location</h3>
+        <p>All one-hour lectures are on the second Wednesday of the month beginning at 10:30 a.m. at William Saroyan Theatre, 700 M Street, Fresno, CA.</p>
+      </aside>
+    </div>
+
+    <div class="footer">© 2025 San Joaquin Valley Town Hall.</div>
+  </div>
+</body>
+</html>

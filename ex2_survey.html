@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IU Survey</title>
+  <style>
+    :root {
+      --iu-blue: #0056a3;
+      --iu-blue-2: #1b7bbf;
+      --border: #5aa3c7;
+      --text: #222;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #ffffff;
+      color: var(--text);
+      margin: 0;
+      padding: 2rem 0;
+      display: flex;
+      justify-content: center;
+    }
+    .card {
+      width: min(900px, 95%);
+      border: 2px solid var(--iu-blue);
+      border-radius: 4px;
+      padding: 20px 28px 28px;
+    }
+    header { display: flex; align-items: center; gap: 20px; margin-bottom: 10px; }
+    header img { width: 80px; height: 80px; object-fit: contain; }
+    h1 { color: var(--iu-blue); margin: 0.25rem 0 0.5rem; font-size: 36px; }
+    p.lead { margin: 0 0 1rem; color: #444; }
+    h2.section { color: var(--iu-blue); margin-top: 18px; font-size: 22px; }
+    label.inline { display: inline-block; width: 160px; font-weight: bold; padding-right: 10px; }
+    input[type="text"], input[type="email"], input[type="date"] {
+      width: 380px; height: 28px; border: 1px solid #999; padding: 2px 6px;
+    }
+    .row { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+    .radio-group, .checkbox-group { margin: 6px 0 14px 0; }
+    .radio-group label, .checkbox-group label { margin-right: 14px; font-weight: normal; }
+    select { height: 30px; min-width: 210px; }
+    .actions { margin-top: 14px; }
+    button { padding: 6px 14px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <header>
+      <img src="https://hcmiu.edu.vn/wp-content/uploads/2017/08/logo-vector-IU-01-150x150.png" alt="IU logo">
+      <div>
+        <h1>Survey</h1>
+        <p class="lead">If you have a moment, we'd appreciate it if you would fill out this survey.</p>
+      </div>
+    </header>
+
+    <h2 class="section">Your information:</h2>
+    <div class="row">
+      <label for="fname" class="inline">First Name</label>
+      <input type="text" id="fname" name="fname">
+    </div>
+    <div class="row">
+      <label for="lname" class="inline">Last Name</label>
+      <input type="text" id="lname" name="lname">
+    </div>
+    <div class="row">
+      <label for="email" class="inline">Email</label>
+      <input type="email" id="email" name="email">
+    </div>
+    <div class="row">
+      <label for="dob" class="inline">Date of Birth</label>
+      <input type="date" id="dob" name="dob">
+    </div>
+
+    <h2 class="section">How did you hear about us?</h2>
+    <div class="radio-group">
+      <label><input type="radio" name="ref" value="search"> Search engine</label>
+      <label><input type="radio" name="ref" value="word"> Word of mouth</label>
+      <label><input type="radio" name="ref" value="social"> Social Media</label>
+      <label><input type="radio" name="ref" value="other"> Other</label>
+    </div>
+
+    <h2 class="section">Would you like to receive announcements about new CDs and special offers?</h2>
+    <div class="checkbox-group">
+      <label><input type="checkbox" name="agree" value="yes_like"> YES, I'd like that.</label>
+    </div>
+    <div class="checkbox-group">
+      <label><input type="checkbox" name="agree_email" value="email_only"> YES, please send me email announcements.</label>
+    </div>
+
+    <div class="row">
+      <label class="inline" for="contact">Please contact me by:</label>
+      <select id="contact" name="contact">
+        <option>Email or postal mail</option>
+        <option>Email only</option>
+        <option>Postal mail only</option>
+      </select>
+    </div>
+
+    <div class="actions">
+      <button type="submit">Submit</button>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Three Column Fixed Layout</title>
+  <style>
+    :root { --frame: #f5d18c; --inner-border: #d9ba74; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--frame); font-family: Arial, Helvetica, sans-serif; }
+    .page { width: 960px; margin: 16px auto; background: #fff; border: 1px solid var(--inner-border); }
+    header, footer { padding: 10px 14px; border-bottom: 1px solid var(--inner-border); }
+    footer { border-top: 1px solid var(--inner-border); border-bottom: none; }
+    .wrap { display: flex; min-height: 420px; border-top: 1px solid var(--inner-border); border-bottom: 1px solid var(--inner-border); }
+    aside { width: 180px; border-right: 1px solid var(--inner-border); padding: 10px; }
+    aside.right { border-right: none; border-left: 1px solid var(--inner-border); }
+    main { flex: 1; padding: 10px; }
+    h1, h2, strong { font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header><strong>Header</strong></header>
+    <div class="wrap">
+      <aside><strong>Sidebar A</strong></aside>
+      <main><strong>Main content</strong></main>
+      <aside class="right"><strong>Sidebar B</strong></aside>
+    </div>
+    <footer><strong>Footer</strong></footer>
+  </div>
+</body>
+</html>
